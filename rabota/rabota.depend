@@ -1,0 +1,59 @@
+# depslib dependency file v1.0
+1775138229 source:e:\codeblocks\rabota\additional.c
+	"additional.h"
+
+1775138231 e:\codeblocks\rabota\additional.h
+	<stdio.h>
+
+1777750162 source:e:\codeblocks\rabota\lab1.c
+	<stdio.h>
+	"lab1.h"
+
+1775150430 e:\codeblocks\rabota\lab1.h
+	<stdio.h>
+
+1775151951 source:e:\codeblocks\rabota\lab2.c
+	<stdio.h>
+	"lab2.h"
+
+1775151677 e:\codeblocks\rabota\lab2.h
+	<stdio.h>
+
+1778434271 source:e:\codeblocks\rabota\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	"lab1.h"
+	"lab2.h"
+	"lab3.h"
+	"lab4.h"
+	"lab5.h"
+	"lab6.h"
+
+1776500040 source:e:\codeblocks\rabota\lab3.c
+	<stdio.h>
+	"lab3.h"
+
+1776500974 e:\codeblocks\rabota\lab3.h
+	<stdio.h>
+	<locale.h>
+
+1778924132 source:e:\codeblocks\rabota\lab4.c
+	<stdio.h>
+	"lab4.h"
+
+1777804917 e:\codeblocks\rabota\lab4.h
+	<stdio.h>
+
+1778341845 e:\codeblocks\rabota\lab5.h
+	<stdio.h>
+
+1779479243 source:e:\codeblocks\rabota\lab5.c
+	<stdio.h>
+
+1778434427 source:e:\codeblocks\rabota\lab6.c
+	<stdio.h>
+
+1778434235 e:\codeblocks\rabota\lab6.h
+	<stdio.h>
+
